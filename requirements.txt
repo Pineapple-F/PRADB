@@ -1,0 +1,7 @@
+torch>=2.2.0
+numpy>=1.26.4
+pandas>=2.2.3
+scikit-learn>=1.6.1
+einops>=0.8.1
+beartype>=0.18.0
+prettytable>=3.10.0

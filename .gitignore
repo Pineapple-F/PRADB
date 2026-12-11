@@ -1,0 +1,30 @@
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets & experiment outputs
+data/
+**/data/
+runs/
+logs/
+*.ckpt
+*.pth
+*.pt
+
+# OS & editor files
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,19 @@
+name: pradb-aaai27
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=2.2.0
+  - pytorch-cuda=12.1
+  - pip:
+      - numpy>=1.26.4
+      - pandas>=2.2.3
+      - scikit-learn>=1.6.1
+      - einops>=0.8.1
+      - beartype>=0.18.0
+      - prettytable>=3.10.0
